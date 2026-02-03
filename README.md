@@ -1,0 +1,2 @@
+# AI-Assisted-Financial-Literacy-Tool-for-First-Time-Investors
+This project is a simple R-based financial literacy tool designed to help first-time investors understand how risk tolerance, investment horizon, and asset allocation affect expected returns and volatility.  The project focuses on education and decision-making, not stock prediction, making it suitable for beginners and academic evaluation.
